@@ -1,0 +1,350 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101c35">
+
+  <title>سياسة الخصوصية | Perminou 2027</title>
+
+  <meta name="description"
+    content="سياسة الخصوصية لتطبيق Perminou 2027 لتعلم السياقة وقواعد السير في المغرب.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --navy: #101c35;
+      --navy-light: #1b2c4d;
+      --orange: #ff9f35;
+      --background: #f4f6fa;
+      --white: #ffffff;
+      --text: #26344b;
+      --muted: #78849a;
+      --border: #e9edf3;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.9;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 10% 20%, #34476d 0, transparent 35%),
+        linear-gradient(135deg, var(--navy), var(--navy-light));
+      color: white;
+      padding: 65px 20px 90px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 280px;
+      height: 280px;
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 50%;
+      top: -130px;
+      right: -80px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 25px;
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    .brand-icon {
+      background: var(--orange);
+      color: var(--navy);
+      width: 43px;
+      height: 43px;
+      border-radius: 13px;
+      display: grid;
+      place-items: center;
+      font-size: 23px;
+    }
+
+    .hero h1 {
+      font-size: clamp(27px, 5vw, 40px);
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .hero p {
+      color: #d2d9e7;
+      font-size: 15px;
+    }
+
+    .updated {
+      display: inline-block;
+      margin-top: 22px;
+      background: rgba(255,255,255,.1);
+      padding: 7px 17px;
+      border-radius: 30px;
+      font-size: 12px;
+      color: #f4f6fb;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: -45px auto 50px;
+      padding: 0 18px;
+      position: relative;
+    }
+
+    .intro {
+      background: white;
+      border-radius: 18px;
+      padding: 25px;
+      margin-bottom: 20px;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 30px rgba(16,28,53,.05);
+    }
+
+    .intro strong {
+      color: var(--navy);
+    }
+
+    .section {
+      background: var(--white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 25px;
+      margin-bottom: 15px;
+      transition: transform .2s ease;
+    }
+
+    .section:hover {
+      transform: translateY(-2px);
+    }
+
+    .section h2 {
+      color: var(--navy);
+      font-size: 18px;
+      font-weight: 800;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .number {
+      background: #fff2e3;
+      color: #e88b20;
+      width: 35px;
+      height: 35px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      font-size: 15px;
+    }
+
+    .section p {
+      color: #647087;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+
+    .section ul {
+      padding-right: 22px;
+      color: #647087;
+      font-size: 14px;
+    }
+
+    .section li {
+      margin-bottom: 6px;
+    }
+
+    .contact {
+      background: linear-gradient(135deg, #fff7ed, #fff);
+      border: 1px solid #ffe3c0;
+      border-radius: 17px;
+      padding: 25px;
+      margin-top: 20px;
+    }
+
+    .contact h2 {
+      color: var(--navy);
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .contact a {
+      display: inline-block;
+      color: #d97813;
+      font-weight: 700;
+      text-decoration: none;
+      margin-top: 8px;
+      direction: ltr;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    footer strong {
+      color: var(--navy);
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 48px 18px 75px;
+      }
+
+      .container {
+        padding: 0 12px;
+      }
+
+      .section, .intro, .contact {
+        padding: 19px;
+      }
+
+      .section h2 {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="hero">
+    <div class="brand">
+      <span class="brand-icon">P</span>
+      <span>Perminou 2027</span>
+    </div>
+
+    <h1>سياسة الخصوصية</h1>
+
+    <p>خصوصيتك وأمان معلوماتك من أولوياتنا</p>
+
+    <div class="updated">
+      آخر تحديث: 28 نوفمبر 2026
+    </div>
+  </header>
+
+  <main class="container">
+
+    <div class="intro">
+      <p>
+        مرحباً بك في <strong>Perminou 2027</strong>.
+        نحن نحترم خصوصيتك ونلتزم بالشفافية في كيفية تعامل
+        التطبيق مع المعلومات. توضح هذه السياسة البيانات التي
+        يتعامل معها التطبيق وكيفية استخدامها وحمايتها.
+      </p>
+    </div>
+
+    <section class="section">
+      <h2><span class="number">01</span> المعلومات التي نجمعها</h2>
+      <p>
+        لا يطلب تطبيق Perminou 2027 إنشاء حساب أو تسجيل الدخول،
+        ولا يجمع بشكل مباشر معلومات شخصية مثل الاسم أو رقم
+        الهاتف أو البريد الإلكتروني أو العنوان.
+      </p>
+      <p>
+        لا يستخدم التطبيق أدوات تحليل الاستخدام (Analytics)،
+        ولا يعرض إعلانات.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">02</span> تخزين البيانات</h2>
+      <p>
+        قد يتم تخزين بعض بيانات الاستخدام محلياً على جهازك،
+        وذلك حسب الوظائف المتاحة داخل التطبيق، ومنها:
+      </p>
+      <ul>
+        <li>نتائج الاختبارات والتقدم في التعلم.</li>
+        <li>الأسئلة التي تضيفها إلى المفضلة.</li>
+        <li>سجل الإجابات والأخطاء.</li>
+      </ul>
+      <p>
+        تُستخدم هذه المعلومات لتسهيل التعلم ومتابعة تقدمك،
+        ولا يتم إرسالها إلى خوادمنا.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">03</span> مشاركة البيانات</h2>
+      <p>
+        لا نقوم ببيع أو تأجير أو مشاركة البيانات الشخصية
+        للمستخدمين مع أطراف ثالثة.
+      </p>
+      <p>
+        لا يستخدم التطبيق خدمات إعلانية أو أدوات تحليل
+        تابعة لأطراف خارجية.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">04</span> أمان البيانات</h2>
+      <p>
+        نحرص على التعامل مع البيانات وفق الوظائف المتاحة
+        داخل التطبيق، وننصح المستخدم بالحفاظ على أمان جهازه
+        وتحديث نظام التشغيل باستمرار.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">05</span> خصوصية الأطفال</h2>
+      <p>
+        التطبيق تعليمي لمساعدة المستخدمين على تعلم قواعد السير
+        والتحضير لامتحان رخصة السياقة. ولا يطلب التطبيق
+        معلومات شخصية من المستخدمين.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2><span class="number">06</span> التغييرات على السياسة</h2>
+      <p>
+        قد نقوم بتحديث سياسة الخصوصية عند إضافة وظائف جديدة
+        أو إجراء تغييرات على التطبيق. سيتم نشر النسخة
+        المحدثة على هذه الصفحة مع تعديل تاريخ آخر تحديث.
+      </p>
+    </section>
+
+    <section class="contact">
+      <h2>07 - التواصل معنا</h2>
+      <p>
+        إذا كانت لديك أي أسئلة أو استفسارات حول سياسة الخصوصية،
+        يمكنك التواصل مع مطور التطبيق عبر البريد الإلكتروني:
+      </p>
+
+      <!-- استبدل البريد الإلكتروني ببريدك الرسمي -->
+      <a href="mailto:YOUR_EMAIL@example.com">
+        YOUR_EMAIL@example.com
+      </a>
+    </section>
+
+  </main>
+
+  <footer>
+    <strong>Perminou 2027</strong>
+    <p>تطبيق تعليمي مستقل لتعلم السياقة وقواعد السير في المغرب.</p>
+    <p>© 2026 جميع الحقوق محفوظة.</p>
+  </footer>
+
+</body>
+</html>
